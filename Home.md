@@ -13,6 +13,7 @@ Here are the default controls of the game, note that you can change them in the 
 * **E** to use/interact
 * **R** drop weapon
 * **C** to open skill menu
+* **A** toggle burst mode for automatic weapons
 * **F3** toggle debug mode
 
 ### How to launch the game from source?
