@@ -13,11 +13,12 @@ Here are the default controls of the game, note that you can change them in the 
 * **E** to use/interact
 * **R** drop weapon
 * **C** to open skill menu
-* **A** toggle burst mode for automatic weapons
+* **Q** toggle burst mode for automatic weapons
 * **F3** toggle debug mode
 
 ### How to launch the game from source?
 1. Download the game as zip
 2. Download [Löve 2D](https://love2d.org/) for your OS
-3. Extract the 2 files and drag the game's folder onto Löve's executable (*love.exe*).  
+3. Extract the 2 files and drag the game's folder onto Löve's executable (*love.exe*).
+* You'll also need [Curl](https://curl.haxx.se/download.html)  
 For more informations refer on the [Löve's wiki](https://love2d.org/wiki/Game_Distribution) or the [forum](https://love2d.org/forums/viewtopic.php?f=4&t=451).
