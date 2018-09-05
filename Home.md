@@ -20,5 +20,5 @@ Here are the default controls of the game, note that you can change them in the 
 1. Download the game as zip
 2. Download [Löve 2D](https://love2d.org/) for your OS
 3. Extract the 2 files and drag the game's folder onto Löve's executable (*love.exe*).
-* You'll also need [Curl](https://curl.haxx.se/download.html)  
+* You'll also need [Curl](https://curl.haxx.se/download.html) (Curl is only required for checking the updates)  
 For more informations refer on the [Löve's wiki](https://love2d.org/wiki/Game_Distribution) or the [forum](https://love2d.org/forums/viewtopic.php?f=4&t=451).
