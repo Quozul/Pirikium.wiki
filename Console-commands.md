@@ -1,3 +1,6 @@
+# The console
+Since version [0.12.0-dev.3](https://github.com/Quozul/Pirikium/commit/ef289968e7fcfe755ff72feda5352c75bcb3d42f), Pirikium include an in-game console which can be openned with the **F1** key, in [0.12.0-dev.4](https://github.com/Quozul/Pirikium/commit/72a38b8b2997392a048405222a3d62de612c2367), the console allow commands, you can find a complete list of them below. In [0.12.0-dev.5](https://github.com/Quozul/Pirikium/commit/0e87cb59c08db4ccda60e6928b29264545ef4977), the console has been redone with a new fancy look with the ability to resize and move the console.
+
 # Shortcuts
 * **F1:** Toggles the console
 * **Up/down arrows:** Navigate through the history.
@@ -9,8 +12,6 @@
 * **Mouse wheel:** Take a look at the older logs
 
 # Commands
-Since version [0.12.0-dev.3](https://github.com/Quozul/Pirikium/commit/ef289968e7fcfe755ff72feda5352c75bcb3d42f), Pirikium include an in-game console which can be openned with the **F1** key, in [0.12.0-dev.4](https://github.com/Quozul/Pirikium/commit/72a38b8b2997392a048405222a3d62de612c2367), the console allow commands, here are a list of them and a small description:
-
 ### lua
 * **Description:** Runs a lua script
 * **Usage:** lua [lua script]
@@ -19,14 +20,10 @@ Since version [0.12.0-dev.3](https://github.com/Quozul/Pirikium/commit/ef289968e
 * **Description:** Prints a value in the console
 * **Usage:** print [value]
 
-### repeat
-* **Description:** Repeats a lua script every [time] seconds
-* **Usage:** repeat [time] [name] [lua script]
+### loop
+* **Description:** Repeat a command every amount of time
+* **Usage:** loop [add|rem|list] [name] [time] [lua script]
 
-### stop_repeat
-* **Description:** Stops a repeated command
-* **Usage:** stop_repeat [name]
-
-### list_repeat
-* **Description:** Lists all repeated command's names
-* **Usage:** list_repeat
+### give
+* **Description:** Give the specified item to the player, only available in the game
+* **Usage:** give [item name]
